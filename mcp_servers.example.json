@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "mcp-gateway": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@latest",
+        "http://100.54.74.12:8811",
+        "--transport",
+        "sse-only",
+        "--allow-http",
+        "--header",
+        "Authorization: Bearer ${AUTH_TOKEN}"
+      ],
+      "env": {
+        "AUTH_TOKEN": "REPLACE_ME"
+      },
+      "enabled": true
+    }
+  }
+}
